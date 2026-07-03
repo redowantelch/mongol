@@ -1,0 +1,9 @@
+{
+  "buildCommand": "pnpm --filter @workspace/api-client-react run build && pnpm --filter @workspace/smart-office run build",
+  "outputDirectory": "artifacts/smart-office/dist/public",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "framework": null,
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://your-api.railway.app/api/:path*" }
+  ]
+}
